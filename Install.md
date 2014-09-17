@@ -10,14 +10,7 @@ apt-get install libcairo-dev libcurl4-openssl-dev
 
 apt-get install libdbusmenu-glib-deb
 
-apt-get install dee-tools
+apt-get install dee-tools libgdal-dev libgeos-dev libgtk2.0-dev libssl-dev libpq-dev libproj-dev libunity-dev libwxgtk3.0-dev
 
-libgdal-dev
-libgeos-dev
-libgtk2.0-dev
-libssl-dev
-libpq-dev
-libproj-dev
-libunity-dev
-libwxgtk3.0-dev
+cmake-gui
 
