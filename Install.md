@@ -14,19 +14,15 @@ apt-get install dee-tools libgdal-dev libgeos-dev libgtk2.0-dev libssl-dev libpq
 
 cmake-gui
 
-Browse Source: nextgismanager folder
-
-Browse Build: nextgismanager/build
-
-grouped: check
-
-advanced: check
+*Browse Source: nextgismanager folder
+*Browse Build: nextgismanager/build
+*grouped: check
+*advanced: check
 
 Configure
 
-Unix Makefiles
-
-Use default native compilers
+*Unix Makefiles
+*Use default native compilers
 
 wxGIS:
 
