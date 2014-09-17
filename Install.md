@@ -62,3 +62,9 @@ Configure
 cd nextgismanager/build
 make
 ```
+
+sudo make install
+
+sudo ldconfig
+
+/usr/local/bin/wxgiscat
