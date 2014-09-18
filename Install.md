@@ -27,37 +27,37 @@ cmake-gui
 ```
 Make sure the following settings are set (modify the folder where NGM was cloned to, if necessary):
 
-*Browse Source: ~/nextgismanager
-*Browse Build: ~/nextgismanager/build
-*grouped: check
-*advanced: check
+* Browse Source: ~/nextgismanager
+* Browse Build: ~/nextgismanager/build
+* grouped: check
+* advanced: check
 
 Hit Configure
 
 Choose:
 
-*Unix Makefiles
-*Use default native compilers
+* Unix Makefiles
+* Use default native compilers
 
 Go to wxGIS group and check the following:
 
-*catalog +
-*desktop +
-*geoprocessing +
-*geoproceddingui +
-*taskmanager -
-*gtk iintegration +
-*unity +
-*portable -
-*curl +
-*email +
-*gnm -
-*geos +
-*openssl +
-*postgres +
-*proj +
+* catalog +
+* desktop +
+* geoprocessing +
+* geoproceddingui +
+* taskmanager -
+* gtk iintegration +
+* unity +
+* portable -
+* curl +
+* email +
+* gnm -
+* geos +
+* openssl +
+* postgres +
+* proj +
 
-Hi Configure
+Hit Configure
 
 Some groups (GEOS, OPENSSL, PROJ, POSTGRES) will be red, ignore it.
 
