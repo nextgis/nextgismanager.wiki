@@ -74,9 +74,12 @@ cd nextgismanager/build
 make
 sudo make install
 sudo ldconfig
+```
 
 ## Run
 
 ```bash
 /usr/local/bin/wxgiscat
 ```
+
+or use (как меню пуск называется в убунту?), type in <code>manager</code>.
