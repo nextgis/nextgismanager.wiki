@@ -1,30 +1,45 @@
+## Prepare
+
+```bash
 cd ~
-
 git clone git@github.com:nextgis/nextgismanager.git
-
 apt-get install cmake cmake-qt-gui
-
 apt-get install libcairo-dev libcurl4-openssl-dev
+```
 
-Для интеграции с Unity:
+For Unity integration:
 
+```bash
 apt-get install libdbusmenu-glib-deb
+```
+Other tools:
 
+```bash
 apt-get install dee-tools libgdal-dev libgeos-dev libgtk2.0-dev libssl-dev libpq-dev libproj-dev libunity-dev libwxgtk3.0-dev
+```
 
+## CMAKE
+
+Run CMAKE GUI:
+
+```bash
 cmake-gui
+```
+Make sure the following settings are set (modify the folder where NGM was cloned to, if necessary):
 
-*Browse Source: nextgismanager folder
-*Browse Build: nextgismanager/build
+*Browse Source: ~/nextgismanager
+*Browse Build: ~/nextgismanager/build
 *grouped: check
 *advanced: check
 
-Configure
+Hit Configure
+
+Choose:
 
 *Unix Makefiles
 *Use default native compilers
 
-wxGIS:
+Go to wxGIS group and check the following:
 
 *catalog +
 *desktop +
@@ -42,29 +57,26 @@ wxGIS:
 *postgres +
 *proj +
 
-Configure
+Hi Configure
 
-(у меня красными оказались GEOS, OPENSSL, PROJ, POSTGRES)
+Some groups (GEOS, OPENSSL, PROJ, POSTGRES) will be red, ignore it.
 
-открывать все группы и смотреть правильно ли cmake пути определил (Ungrouped Entries, CAIRO)
+Put Release in CMAKE_BUILD_TYPE in CMAKE.
 
-в CMAKE в CMAKE_BUILD_TYPE надо поставить Release
+Hit Configure
 
-Configure
+There should be no more red. Unfold all parameters, there should be no NOTFOUND except for GDAL_DEBUG and some parameters under GTK.
 
-(краснота уходит)
-
-Раскрыть все параметры, не должно быть NOTFOUND кроме GDAL_DEBUG и пары-тройки параметров в GTK
-
-Консоль
+## Console
 
 ```
 cd nextgismanager/build
 make
-```
-
 sudo make install
-
 sudo ldconfig
 
+## Run
+
+```bash
 /usr/local/bin/wxgiscat
+```
