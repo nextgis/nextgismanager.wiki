@@ -1,3 +1,5 @@
+#Install
+
 ## Prepare
 
 ```bash
@@ -83,3 +85,14 @@ sudo ldconfig
 ```
 
 or use (как меню пуск называется в убунту?), type in <code>manager</code>.
+
+#Update
+
+```bash
+git pull
+cd build
+cmake ../
+make
+sudo make install
+```
+```
