@@ -95,4 +95,13 @@ cmake ../
 make
 sudo make install
 ```
+
+#Config 
+
+##Context menus
+Settings won't get changed after update and make install. Remove or backup config so that NextGIS Manager will create a fresh one on next start with new right-click options.
+
+```bash
+cd ~/.wxgis/
+mv wxGISCatalog.xml wxGISCatalog_old.xml
 ```
