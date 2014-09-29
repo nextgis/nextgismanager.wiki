@@ -48,7 +48,7 @@ Go to wxGIS group and check the following:
 * geoprocessing +
 * geoproceddingui +
 * taskmanager -
-* gtk iintegration +
+* gtk integration +
 * unity +
 * portable -
 * curl +
@@ -84,7 +84,7 @@ sudo ldconfig
 /usr/local/bin/wxgiscat
 ```
 
-or use (как меню пуск называется в убунту?), type in <code>manager</code>.
+or use dash, type in <code>manager</code>.
 
 #Update
 
