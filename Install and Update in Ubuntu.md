@@ -47,6 +47,7 @@ Go to wxGIS group and check the following:
 * desktop +
 * geoprocessing +
 * geoproceddingui +
+* translation +
 * taskmanager -
 * gtk integration +
 * unity +
