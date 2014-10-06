@@ -12,7 +12,7 @@ apt-get install libcairo-dev libcurl4-openssl-dev
 For Unity integration:
 
 ```bash
-apt-get install libdbusmenu-glib-deb
+apt-get install libdbusmenu-glib-dev
 ```
 Other tools:
 
