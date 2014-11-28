@@ -70,6 +70,8 @@ Hit Configure
 
 There should be no more red. Unfold all parameters, there should be no NOTFOUND except for GDAL_DEBUG and some parameters under GTK.
 
+Hit Generate
+
 ## Console
 
 ```
