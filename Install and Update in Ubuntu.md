@@ -99,6 +99,12 @@ make
 sudo make install
 ```
 
+or use pre-prepared script:
+
+```bash
+./opt/update.sh
+```
+
 #Config 
 
 ##Context menus
