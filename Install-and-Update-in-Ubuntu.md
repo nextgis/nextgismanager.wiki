@@ -17,7 +17,7 @@ apt-get install libdbusmenu-glib-dev
 Other tools:
 
 ```bash
-apt-get install dee-tools libgdal-dev libgeos-dev libgtk2.0-dev libssl-dev libpq-dev libproj-dev libunity-dev libwxgtk3.0-dev
+apt-get install dee-tools libgdal1-dev libgeos-dev libgtk2.0-dev libssl-dev libpq-dev libproj-dev libunity-dev libwxgtk3.0-dev
 ```
 
 ## CMAKE
